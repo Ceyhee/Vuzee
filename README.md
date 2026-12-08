@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="mobile/src/stmobile/res/drawable-nodpi/ic_launcher_default.webp" alt="Vuzee Logo" width="96" height="96" />
+<img src=".github/assets/vuzee-logo.svg" alt="Vuzee Logo" width="96" height="96" />
 
 # Vuzee
 
