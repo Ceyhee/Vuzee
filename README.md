@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".github/assets/vuzee-logo.svg" alt="Vuzee Logo" width="96" height="96" />
+<img src=".github/assets/vuzee-logo.svg" alt="Vuzee Logo" width="112" />
 
 # Vuzee
 
