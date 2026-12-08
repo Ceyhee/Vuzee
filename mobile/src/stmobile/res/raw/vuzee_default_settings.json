@@ -140,7 +140,7 @@
       },
       "chip_tabs_style": {
         "t": "i",
-        "v": 0
+        "v": 1
       },
       "card_corners": {
         "t": "i",
@@ -168,7 +168,7 @@
       },
       "nav_bar_style": {
         "t": "i",
-        "v": 0
+        "v": 1
       },
       "disable_global_blur": {
         "t": "b",
@@ -176,7 +176,7 @@
       },
       "glass_blur": {
         "t": "i",
-        "v": 2
+        "v": 3
       },
       "anim_speed": {
         "t": "i",
@@ -184,7 +184,7 @@
       },
       "top_bar_style": {
         "t": "i",
-        "v": 0
+        "v": 1
       },
       "compact_card_spacing": {
         "t": "b",

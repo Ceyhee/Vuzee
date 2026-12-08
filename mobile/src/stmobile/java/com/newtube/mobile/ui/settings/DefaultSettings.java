@@ -31,7 +31,7 @@ import java.util.Iterator;
 public final class DefaultSettings {
     private static final String TAG = "DefaultSettings";
     private static final String MIGRATIONS_PREFS = "newtube_migrations";
-    private static final String KEY_APPLIED = "vuzee_default_settings_20261208_v4";
+    private static final String KEY_APPLIED = "vuzee_default_settings_20261208_v5";
     private static final String FORMAT = "vuzee-settings";
 
     private static final String[] DATA = {"general_data", "main_ui_data2", "video_player_data",

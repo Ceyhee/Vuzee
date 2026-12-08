@@ -343,7 +343,7 @@ public final class UiStylePrefs {
     // ---- Tabs & Bars ----------------------------------------------------------------------------
 
     public static int navBarStyle(Context context) {
-        return prefs(context).getInt("nav_bar_style", NAV_FOLLOW);
+        return prefs(context).getInt("nav_bar_style", NAV_GLASS);
     }
 
     public static void setNavBarStyle(Context context, int style) {
@@ -358,7 +358,7 @@ public final class UiStylePrefs {
     }
 
     public static int topBarStyle(Context context) {
-        return prefs(context).getInt("top_bar_style", TOP_FOLLOW);
+        return prefs(context).getInt("top_bar_style", TOP_GLASS);
     }
 
     public static void setTopBarStyle(Context context, int style) {
@@ -373,7 +373,7 @@ public final class UiStylePrefs {
     }
 
     public static int chipTabsStyle(Context context) {
-        return prefs(context).getInt("chip_tabs_style", CHIPS_FOLLOW);
+        return prefs(context).getInt("chip_tabs_style", CHIPS_GLASS);
     }
 
     public static void setChipTabsStyle(Context context, int style) {
@@ -414,7 +414,7 @@ public final class UiStylePrefs {
     }
 
     public static int glassBlurLevel(Context context) {
-        return prefs(context).getInt("glass_blur", BLUR_NORMAL);
+        return prefs(context).getInt("glass_blur", BLUR_HEAVY);
     }
 
     public static void setGlassBlurLevel(Context context, int level) {
