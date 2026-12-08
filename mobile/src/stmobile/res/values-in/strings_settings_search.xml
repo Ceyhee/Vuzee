@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pencarian di Pengaturan ponsel (SettingsSearch, SettingsSearchController). -->
+<resources>
+    <string name="mobile_settings_search_hint">Cari pengaturan</string>
+    <string name="mobile_settings_search_none">Tidak ada pengaturan yang cocok dengan “%1$s”</string>
+
+    <!-- Kata kunci tambahan yang sering dicari pengguna. Dipisahkan spasi; setiap kata cocok dari awal kata. -->
+    <string name="mobile_settings_search_kw_account">masuk login keluar logout google profil ganti akun</string>
+    <string name="mobile_settings_search_kw_theme">mode gelap terang malam tampilan warna tema dark light</string>
+    <string name="mobile_settings_search_kw_customize">kustomisasi personalisasi tampilan gaya tata letak tema</string>
+    <string name="mobile_settings_search_kw_country">negara wilayah lokasi</string>
+    <string name="mobile_settings_search_kw_start_screen">mulai buka awal tab default halaman beranda</string>
+    <string name="mobile_settings_search_kw_interface_size">skala ui zoom font ukuran teks kepadatan besar kecil</string>
+    <string name="mobile_settings_search_kw_tabs">bilah bawah atas bagian navigasi jelajah tombol cast notifikasi lonceng</string>
+    <string name="mobile_settings_search_kw_hidden">sembunyikan ditonton filter premiere mendatang live</string>
+    <string name="mobile_settings_search_kw_video_menu">menu konteks titik tiga tekan lama opsi</string>
+    <string name="mobile_settings_search_kw_channels_order">langganan urutkan channel</string>
+    <string name="mobile_settings_search_kw_watch_history">jeda riwayat samaran incognito</string>
+    <string name="mobile_settings_search_kw_video_ends">putar otomatis ulangi loop acak video berikutnya</string>
+    <string name="mobile_settings_search_kw_background">putar latar belakang picture in picture pip audio saja kecilkan</string>
+    <string name="mobile_settings_search_kw_natural_voice">nada pitch suara cepat lambat</string>
+    <string name="mobile_settings_search_kw_audio_focus">panggilan notifikasi aplikasi lain gangguan suara</string>
+    <string name="mobile_settings_search_kw_hide_related">saran terkait rekomendasi berikutnya</string>
+    <string name="mobile_settings_search_kw_dislikes">return youtube dislike ryd tidak suka</string>
+    <string name="mobile_settings_search_kw_home_layout">baris rak korsel feed grid smarttube beranda</string>
+    <string name="mobile_settings_search_kw_app_icon">peluncur logo layar utama lama klasik fantasy kaca hati ruby play gelap api</string>
+    <string name="mobile_settings_search_kw_quality">resolusi 4k 1080p 720p hd hemat data seluler kualitas</string>
+    <string name="mobile_settings_search_kw_loudness">normalisasi volume otomatis pelan keras nyaring</string>
+    <string name="mobile_settings_search_kw_player_volume">pelan keras suara penguat boost gain 125 150 175 200</string>
+    <string name="mobile_settings_search_kw_captions">subtitle teks cc terjemahan</string>
+    <string name="mobile_settings_search_kw_sponsorblock">lewati sponsor iklan segmen intro</string>
+    <string name="mobile_settings_search_kw_dearrow">clickbait judul thumbnail</string>
+    <string name="mobile_settings_search_kw_backup">ekspor impor simpan cadangan pengaturan</string>
+    <string name="mobile_settings_search_kw_buffer">buffering cache memori</string>
+    <string name="mobile_settings_search_kw_dns">dns ipv4 ipv6 server</string>
+    <string name="mobile_settings_search_kw_conscrypt">ssl tls sertifikat keamanan sensor blokir byebyedpi</string>
+    <string name="mobile_settings_search_kw_multi_profiles">profil per akun terpisah berbeda</string>
+    <string name="mobile_settings_search_kw_updates">pembaruan update versi rilis baru notifikasi</string>
+    <string name="mobile_settings_search_kw_diagnostic_log">laporan bug log debug</string>
+    <string name="mobile_settings_search_kw_gesture_levels">gestur kecerahan volume</string>
+    <string name="mobile_settings_search_kw_gesture_seek">gestur geser lompat maju mundur</string>
+    <string name="mobile_settings_search_kw_double_tap_seek">ketuk dua kali lompat maju mundur detik interval</string>
+    <string name="mobile_settings_search_kw_loader">loader pemuatan spinner progres neon kaca buram cincin bola orbit</string>
+    <string name="mobile_settings_search_kw_badge_icons">mix musik not ikon simbol pil lencana durasi waktu</string>
+    <string name="mobile_settings_search_kw_seek_pill">ketuk dua kali lompat maju mundur 10 detik animasi riak pil</string>
+    <string name="mobile_settings_search_kw_watched_bar">progres ditonton garis merah bilah riwayat thumbnail</string>
+    <string name="mobile_settings_search_kw_home_chips">chip topik kategori filter beranda sembunyikan tampilkan</string>
+    <string name="mobile_settings_search_kw_haptics">haptik getaran getar sentuh umpan balik</string>
+    <string name="mobile_settings_search_kw_refresh_sound">suara segarkan pop audio tarik geser bisu</string>
+    <string name="mobile_settings_search_kw_short_ends">shorts ulangi loop gulir otomatis berikutnya</string>
+    <string name="mobile_settings_search_kw_stable_volume">volume stabil drc kompresi rentang dinamis audio keras pelan</string>
+    <string name="mobile_settings_search_kw_equalizer">equalizer eq audio bass treble frekuensi pita preset kustom suara</string>
+    <string name="mobile_settings_search_web_signin">chat google masuk login cookie akun sesi kirim pesan</string>
+</resources>

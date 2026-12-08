@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Authentic YouTube / Material circular indeterminate arc timing (1333 ms cycle). -->
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+    <objectAnimator
+        android:duration="1333"
+        android:propertyName="trimPathEnd"
+        android:repeatCount="infinite"
+        android:valueType="floatType">
+        <propertyValuesHolder android:propertyName="trimPathEnd">
+            <keyframe android:fraction="0" android:value="0.03" />
+            <keyframe
+                android:fraction="0.5"
+                android:interpolator="@android:interpolator/fast_out_slow_in"
+                android:value="0.78" />
+            <keyframe android:fraction="1" android:value="0.78" />
+        </propertyValuesHolder>
+    </objectAnimator>
+    <objectAnimator
+        android:duration="1333"
+        android:propertyName="trimPathStart"
+        android:repeatCount="infinite"
+        android:valueType="floatType">
+        <propertyValuesHolder android:propertyName="trimPathStart">
+            <keyframe android:fraction="0" android:value="0" />
+            <keyframe android:fraction="0.5" android:value="0" />
+            <keyframe
+                android:fraction="1"
+                android:interpolator="@android:interpolator/fast_out_slow_in"
+                android:value="0.75" />
+        </propertyValuesHolder>
+    </objectAnimator>
+    <objectAnimator
+        android:duration="1333"
+        android:interpolator="@android:interpolator/linear"
+        android:propertyName="trimPathOffset"
+        android:repeatCount="infinite"
+        android:valueFrom="0"
+        android:valueTo="0.25"
+        android:valueType="floatType" />
+</set>

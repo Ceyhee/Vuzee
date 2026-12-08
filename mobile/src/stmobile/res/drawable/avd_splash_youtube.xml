@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- YouTube Original-style launch animation: crisp red rounded badge pops in with white play triangle (480 ms). -->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector
+            android:width="240dp"
+            android:height="240dp"
+            android:viewportWidth="240"
+            android:viewportHeight="240">
+            <group
+                android:name="yt_badge"
+                android:pivotX="120"
+                android:pivotY="120"
+                android:scaleX="0.72"
+                android:scaleY="0.72">
+                <!-- Classic YouTube rounded rectangle silhouette centered at (120,120), 116x82 -->
+                <path
+                    android:name="yt_bg"
+                    android:fillAlpha="0"
+                    android:fillColor="#FFFF0000"
+                    android:pathData="M175.6,91.8 C174.3,86.8 170.4,82.9 165.4,81.6 C156.4,79.2 120,79.2 120,79.2 C120,79.2 83.6,79.2 74.6,81.6 C69.6,82.9 65.7,86.8 64.4,91.8 C62,100.8 62,120 62,120 C62,120 62,139.2 64.4,148.2 C65.7,153.2 69.6,157.1 74.6,158.4 C83.6,160.8 120,160.8 120,160.8 C120,160.8 156.4,160.8 165.4,158.4 C170.4,157.1 174.3,153.2 175.6,148.2 C178,139.2 178,120 178,120 C178,120 178,100.8 175.6,91.8 Z" />
+            </group>
+            <group
+                android:name="yt_play"
+                android:pivotX="120"
+                android:pivotY="120"
+                android:scaleX="0.55"
+                android:scaleY="0.55">
+                <!-- Crisp white play triangle -->
+                <path
+                    android:name="yt_play_path"
+                    android:fillAlpha="0"
+                    android:fillColor="#FFFFFFFF"
+                    android:pathData="M108,102.5 L108,137.5 L138.5,120 Z" />
+            </group>
+        </vector>
+    </aapt:attr>
+
+    <!-- 0-300 ms: YouTube red badge pops in with slight settle -->
+    <target android:name="yt_badge">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator
+                    android:duration="260"
+                    android:interpolator="@android:interpolator/fast_out_slow_in"
+                    android:propertyName="scaleX"
+                    android:valueFrom="0.72"
+                    android:valueTo="1.03" />
+                <objectAnimator
+                    android:duration="260"
+                    android:interpolator="@android:interpolator/fast_out_slow_in"
+                    android:propertyName="scaleY"
+                    android:valueFrom="0.72"
+                    android:valueTo="1.03" />
+                <objectAnimator
+                    android:duration="160"
+                    android:interpolator="@android:interpolator/fast_out_slow_in"
+                    android:propertyName="scaleX"
+                    android:startOffset="260"
+                    android:valueFrom="1.03"
+                    android:valueTo="1.0" />
+                <objectAnimator
+                    android:duration="160"
+                    android:interpolator="@android:interpolator/fast_out_slow_in"
+                    android:propertyName="scaleY"
+                    android:startOffset="260"
+                    android:valueFrom="1.03"
+                    android:valueTo="1.0" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="yt_bg">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:duration="200"
+                android:interpolator="@android:interpolator/fast_out_slow_in"
+                android:propertyName="fillAlpha"
+                android:valueFrom="0"
+                android:valueTo="1" />
+        </aapt:attr>
+    </target>
+    <!-- 90-360 ms: White play triangle punches in -->
+    <target android:name="yt_play">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator
+                    android:duration="250"
+                    android:interpolator="@android:interpolator/fast_out_slow_in"
+                    android:propertyName="scaleX"
+                    android:startOffset="90"
+                    android:valueFrom="0.55"
+                    android:valueTo="1.0" />
+                <objectAnimator
+                    android:duration="250"
+                    android:interpolator="@android:interpolator/fast_out_slow_in"
+                    android:propertyName="scaleY"
+                    android:startOffset="90"
+                    android:valueFrom="0.55"
+                    android:valueTo="1.0" />
+            </set>
+        </aapt:attr>
+    </target>
+    <target android:name="yt_play_path">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:duration="200"
+                android:interpolator="@android:interpolator/fast_out_slow_in"
+                android:propertyName="fillAlpha"
+                android:startOffset="90"
+                android:valueFrom="0"
+                android:valueTo="1" />
+        </aapt:attr>
+    </target>
+</animated-vector>

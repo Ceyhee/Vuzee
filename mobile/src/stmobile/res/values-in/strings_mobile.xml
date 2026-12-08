@@ -1,0 +1,796 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mobile_player_back">Kembali</string>
+    <string name="mobile_player_minimize">Perkecil</string>
+    <string name="mobile_player_audio_only">Hanya audio</string>
+    <string name="mobile_player_audio_off">Video aktif</string>
+    <string name="mobile_player_play">Putar</string>
+    <string name="mobile_player_pause">Jeda</string>
+    <string name="mobile_player_replay">Putar ulang</string>
+    <string name="mobile_player_fullscreen">Beralih layar penuh</string>
+    <string name="mobile_player_hide_actions">Sembunyikan tindakan</string>
+    <string name="mobile_player_show_actions">Tampilkan tindakan</string>
+    <string name="mobile_player_quality">Kualitas</string>
+    <string name="mobile_player_audio_track">Trek audio</string>
+    <string name="mobile_player_subtitles">Subtitle</string>
+    <string name="mobile_player_speed">Kecepatan pemutaran</string>
+    <string name="mobile_player_sleep_timer">Timer tidur</string>
+    <string name="mobile_feed_all">Semua</string>
+    <string name="mobile_feed_show_filters">Tampilkan filter</string>
+    <string name="mobile_player_autoplay">Putar otomatis</string>
+    <string name="mobile_sleep_end_of_video">Akhir video</string>
+    <string name="mobile_sleep_left">Sisa %1$d mnt</string>
+    <string name="mobile_sleep_toast_minutes">Video akan dijeda dalam %1$s</string>
+    <string name="mobile_sleep_toast_end">Video akan dijeda di akhir</string>
+    <string name="mobile_sleep_toast_off">Timer tidur nonaktif</string>
+    <string name="mobile_player_chapter_button">Bab: %1$s. Tampilkan semua bab</string>
+    <string name="mobile_player_release_to_cancel">Lepaskan untuk membatalkan</string>
+    <string name="mobile_player_pip">Picture-in-picture</string>
+    <string name="mobile_player_previous">Sebelumnya</string>
+    <string name="mobile_player_next">Berikutnya</string>
+    <string name="mobile_playlist_play_all">Putar semua</string>
+    <string name="mobile_playlist_shuffle">Acak</string>
+    <string name="mobile_player_zoom_fill">Diperbesar hingga penuh</string>
+    <string name="mobile_player_zoom_original">Asli</string>
+
+    <!-- Menu lembar bawah pemutar -->
+    <string name="mobile_player_more">Opsi lainnya</string>
+    <string name="mobile_menu_more">Lainnya</string>
+    <string name="mobile_menu_watch_regular">Tonton di pemutar normal</string>
+    <string name="mobile_shorts_autoscroll">Gulir otomatis</string>
+    <string name="mobile_player_skip_segment">Lewati</string>
+    <string name="mobile_shorts_rest_title">Sudah menang, Nak??</string>
+    <string name="mobile_shorts_rest_message">Sudah 30 menit menonton Shorts. Istirahat dulu ya :)</string>
+    <string name="mobile_shorts_rest_ok">Oke, oke</string>
+    <string name="mobile_quality_auto_current">Otomatis (%1$s)</string>
+    <string name="mobile_quality_auto_short">Otomatis</string>
+    <string name="mobile_menu_repeat">Mode ulang</string>
+    <string name="mobile_menu_shuffle">Acak</string>
+    <string name="mobile_menu_zoom">Zoom</string>
+    <string name="mobile_menu_background">Putar di latar belakang</string>
+    <string name="mobile_menu_stats">Statistik untuk nerd</string>
+    <string name="mobile_menu_playlist_add">Simpan ke playlist</string>
+    <string name="mobile_menu_queue">Antrean pemutaran</string>
+    <string name="mobile_menu_on">Aktif</string>
+    <string name="mobile_menu_off">Nonaktif</string>
+
+    <!-- Notifikasi media pemutaran latar belakang -->
+    <string name="mobile_playback_channel_name">Pemutaran</string>
+    <string name="mobile_playback_channel_desc">Kontrol media untuk pemutaran di latar belakang</string>
+
+    <!-- Halaman tonton -->
+    <string name="mobile_watch_like">Suka</string>
+    <string name="mobile_watch_dislike">Tidak suka</string>
+    <string name="mobile_watch_share">Bagikan</string>
+    <string name="mobile_lyrics">Lirik</string>
+    <string name="mobile_lyrics_none">Lirik tidak tersedia untuk lagu ini</string>
+    <string name="mobile_lyrics_source">Sumber: %1$s</string>
+    <string name="mobile_lyrics_provider_description">Penyedia lirik: %1$s</string>
+    <string name="mobile_lyrics_provider_choose">Pilih penyedia lirik</string>
+    <string name="mobile_lyrics_provider_current">Penyedia saat ini</string>
+    <string name="mobile_lyrics_provider_found">Lirik ditemukan · Ketuk untuk menggunakan</string>
+    <string name="mobile_lyrics_provider_fetching">Mengambil lirik&#8230;</string>
+    <string name="mobile_lyrics_provider_not_fetched">Ketuk untuk mengambil</string>
+    <string name="mobile_lyrics_provider_not_found">Lirik tidak ditemukan</string>
+    <string name="mobile_watch_save">Simpan</string>
+    <string name="mobile_watch_saved">Tersimpan</string>
+    <string name="mobile_watch_subscribe">Berlangganan</string>
+    <string name="mobile_watch_subscribed">Sudah berlangganan</string>
+    <string name="mobile_watch_related">Berikutnya</string>
+    <string name="mobile_watch_chip_all">Semua</string>
+    <string name="mobile_watch_chip_channel">Dari %1$s</string>
+    <string name="mobile_watch_chip_new">Baru untuk Anda</string>
+    <string name="mobile_watch_chip_watched">Lanjutkan menonton</string>
+    <string name="mobile_settings_watch_style">Halaman tonton</string>
+    <string name="mobile_settings_watch_style_compact">Ringkas</string>
+    <string name="mobile_settings_watch_style_compact_desc">Tombol tindakan di sebelah Berlangganan, komentar teratas satu per satu</string>
+    <string name="mobile_settings_watch_style_classic">Klasik</string>
+    <string name="mobile_settings_watch_style_classic_desc">Tombol berlabel dan baris channel terpisah</string>
+    <string name="mobile_settings_player_buttons">Tombol pemutar</string>
+    <string name="mobile_settings_player_buttons_summary">Tampilkan atau sembunyikan tombol pada video</string>
+    <string name="mobile_settings_player_buttons_note">Tombol yang disembunyikan tetap nonaktif di setiap video. Perubahan akan terlihat saat pemutar dibuka lagi.</string>
+    <string name="mobile_settings_player_buttons_top">Bilah atas</string>
+    <string name="mobile_settings_player_buttons_center">Tengah</string>
+    <string name="mobile_settings_player_buttons_fullscreen">Tindakan layar penuh</string>
+    <string name="mobile_settings_player_prev_next">Sebelumnya dan berikutnya</string>
+    <string name="mobile_settings_player_buttons_inline">Pemutar normal</string>
+    <string name="mobile_settings_player_inline_pills">Kecepatan dan kualitas</string>
+    <string name="mobile_player_lock">Kunci layar</string>
+    <string name="mobile_player_locked">Terkunci · ketuk untuk membuka</string>
+    <string name="mobile_transcript">Transkrip</string>
+    <string name="mobile_transcript_follow">Ikuti video menggunakan transkrip.</string>
+    <string name="mobile_transcript_show">Tampilkan transkrip</string>
+    <string name="mobile_transcript_search">Cari di transkrip</string>
+    <string name="mobile_transcript_none">Video ini tidak memiliki transkrip.</string>
+    <string name="mobile_transcript_failed">Tidak dapat memuat transkrip.</string>
+    <string name="mobile_transcript_copy">Salin transkrip</string>
+    <string name="mobile_transcript_copied">Transkrip disalin</string>
+    <string name="mobile_transcript_line_copied">Baris disalin</string>
+    <string name="mobile_transcript_replay">Putar baris ini</string>
+    <string name="mobile_transcript_word_failed">Tidak dapat menerjemahkan</string>
+    <string name="mobile_description_details">Detail video</string>
+    <string name="mobile_description_date">Tanggal</string>
+    <string name="mobile_player_more_videos">Video lainnya</string>
+    <string name="mobile_watch_offline">Anda sedang offline</string>
+    <string name="mobile_watch_queue_from">Diputar dari %1$s</string>
+    <string name="mobile_watch_queue_fallback">antrean</string>
+    <string name="mobile_watch_queue_now_playing">Sedang diputar</string>
+    <string name="mobile_watch_description">Deskripsi</string>
+    <string name="mobile_description_likes">Suka</string>
+    <string name="mobile_description_views">Penayangan</string>
+    <string name="mobile_watch_share_subject">Tonton video ini</string>
+    <string name="mobile_watch_share_at">Berbagi mulai dari %1$s</string>
+
+    <!-- Panel komentar -->
+    <string name="mobile_comments_entry">Komentar</string>
+    <string name="mobile_settings_card_style">Gaya kartu</string>
+    <string name="mobile_you_about">Tentang Vuzee  ›</string>
+    <string name="mobile_card_style_plain">Minimalis</string>
+    <string name="mobile_card_style_plain_desc">Kaca tipis di atas hitam dengan tepi kaca, tanpa aksen</string>
+    <string name="mobile_card_style_minimal">Minimalis</string>
+    <string name="mobile_card_style_minimal_desc">Pendar aksen lembut di kanan atas, tepi hangat di kanan bawah</string>
+    <string name="mobile_card_style_ember">Bara sudut</string>
+    <string name="mobile_card_style_ember_desc">Hampir hitam, dengan satu pendar aksen di sudut kanan bawah</string>
+    <string name="mobile_card_style_frosted">Kaca buram</string>
+    <string name="mobile_card_style_frosted_desc">Kaca buram di atas cahaya aksen yang lembut</string>
+    <string name="mobile_card_style_mist">Kabut aksen</string>
+    <string name="mobile_card_style_mist_desc">Sapuan aksen tipis yang memudar dari sebelah kiri</string>
+    <string name="mobile_card_style_rim">Tepi bercahaya</string>
+    <string name="mobile_card_style_rim_desc">Aksen hanya di sepanjang tepi atas</string>
+    <string name="mobile_card_style_dual">Cahaya ganda</string>
+    <string name="mobile_card_style_dual_desc">Pendar aksen di bawah dan sorotan putih di atas</string>
+    <string name="mobile_settings_launch_animation">Animasi pembuka</string>
+    <string name="mobile_launch_youtube_original">YouTube Original</string>
+    <string name="mobile_launch_youtube_original_desc">Animasi logo putar merah klasik ala YouTube asli</string>
+    <string name="mobile_launch_glass_tile">Ubin kaca</string>
+    <string name="mobile_launch_glass_tile_desc">Ubin kaca dengan ikon putar di dalamnya dan kilau cahaya</string>
+    <string name="mobile_launch_glass_shadow">Bayangan kaca</string>
+    <string name="mobile_launch_glass_shadow_desc">Ikon putar dengan bayangan kaca yang meluncur di belakangnya</string>
+    <string name="mobile_launch_trace">Garis tepi</string>
+    <string name="mobile_launch_trace_desc">Garis tipis menggambar ikon putar, lalu terisi penuh</string>
+    <string name="mobile_launch_pill">Pil</string>
+    <string name="mobile_launch_pill_desc">Butiran kaca memanjang menjadi pil di sekitar ikon putar</string>
+    <string name="mobile_launch_ripple">Riak</string>
+    <string name="mobile_launch_ripple_desc">Ikon putar muncul dan cincin kaca beriak keluar</string>
+    <string name="mobile_launch_off">Nonaktif</string>
+    <string name="mobile_launch_off_desc">Langsung membuka Beranda</string>
+    <string name="mobile_hype_title">Hype video ini</string>
+    <string name="mobile_hype_points">Poin hype</string>
+    <string name="mobile_comments_title">Komentar</string>
+    <string name="mobile_comments_replies_title">Balasan</string>
+    <string name="mobile_comments_none">Belum ada komentar</string>
+    <string name="mobile_comments_load_error">Tidak dapat memuat komentar.</string>
+    <string name="mobile_comments_replies_load_error">Tidak dapat memuat balasan.</string>
+    <string name="mobile_comments_sort_top">Teratas</string>
+    <string name="mobile_comments_sort_top_hint">Paling banyak disukai dulu</string>
+    <string name="mobile_comments_sort_newest">Terbaru</string>
+    <string name="mobile_comments_sort_newest_hint">Mungkin menyertakan spam</string>
+    <string name="mobile_comments_sort_timed">Berwaktu</string>
+    <string name="mobile_comments_sort_timed_hint">Hanya komentar dengan stempel waktu</string>
+    <string name="mobile_comments_none_timed">Tidak ada komentar dengan stempel waktu</string>
+    <string name="mobile_comments_sort_description">Urutkan komentar: %1$s</string>
+    <string name="mobile_comments_close">Tutup komentar</string>
+    <string name="mobile_comments_back">Kembali ke komentar</string>
+    <string name="mobile_comments_read_more">Baca selengkapnya</string>
+    <string name="mobile_comments_show_less">Tampilkan lebih sedikit</string>
+    <string name="mobile_comments_open_replies">Buka balasan</string>
+    <string name="mobile_comments_copy">Salin komentar</string>
+    <string name="mobile_comments_copied">Komentar disalin</string>
+    <string name="mobile_comments_like">Sukai komentar</string>
+    <string name="mobile_comments_unlike">Hapus suka</string>
+    <string name="mobile_comments_liked">Disukai</string>
+    <string name="mobile_comments_sign_in_to_like">Masuk untuk menyukai komentar</string>
+    <string name="mobile_comments_add_hint">Tambahkan komentar&#8230;</string>
+    <string name="mobile_comments_reply_hint">Tambahkan balasan&#8230;</string>
+    <string name="mobile_comments_reply">Balas</string>
+    <string name="mobile_comments_post">Kirim</string>
+    <string name="mobile_comments_posted">Komentar terkirim</string>
+    <string name="mobile_comments_reply_posted">Balasan terkirim</string>
+    <string name="mobile_comments_view_reply">Lihat</string>
+    <string name="mobile_comments_post_failed">Tidak dapat mengirim komentar Anda</string>
+    <string name="mobile_comments_post_failed_reason">Tidak dapat mengirim: %1$s</string>
+    <string name="mobile_comments_try_again">Coba lagi</string>
+    <string name="mobile_comments_sign_in_to_comment">Masuk untuk berkomentar</string>
+    <string name="mobile_comments_more">Tindakan lainnya</string>
+    <string name="mobile_comments_delete">Hapus</string>
+    <string name="mobile_comments_translate_to">Terjemahkan ke %1$s</string>
+    <string name="mobile_comments_show_original">Lihat asli</string>
+    <string name="mobile_comments_already_translated">Sudah dalam bahasa Anda</string>
+    <string name="mobile_comments_translate_failed">Tidak dapat menerjemahkan komentar</string>
+    <string name="mobile_comments_delete_title">Hapus komentar?</string>
+    <string name="mobile_comments_delete_reply_title">Hapus balasan?</string>
+    <string name="mobile_comments_delete_message">Komentar akan dihapus untuk semua orang.</string>
+    <string name="mobile_comments_delete_cancel">Batal</string>
+    <string name="mobile_comments_deleted">Komentar dihapus</string>
+    <string name="mobile_comments_delete_failed">Tidak dapat menghapus komentar</string>
+    <plurals name="mobile_comments_replies">
+        <item quantity="other">%1$d balasan</item>
+    </plurals>
+
+    <!-- Panel live chat -->
+    <string name="mobile_live_chat_entry">Live chat</string>
+    <string name="mobile_live_chat_title">Live chat</string>
+    <string name="mobile_live_chat_empty">Menunggu pesan&#8230;</string>
+
+    <string name="mobile_sheet_close">Tutup</string>
+
+    <string name="mobile_dialog_back">Kembali</string>
+    <string name="mobile_dialog_unavailable">Belum tersedia di ponsel.</string>
+    <string name="mobile_back">Kembali</string>
+    <string name="mobile_search_hint">Cari video</string>
+    <string name="mobile_channel_search">Cari di channel ini</string>
+    <string name="mobile_channel_search_hint">Cari di channel ini</string>
+    <string name="mobile_channel_search_close">Tutup pencarian</string>
+    <string name="mobile_search_button">Cari</string>
+    <string name="mobile_search_voice">Pencarian suara</string>
+    <string name="mobile_search_insert">Perhalus pencarian ini</string>
+    <string name="mobile_search_clear">Hapus pencarian</string>
+    <string name="mobile_search_filters">Filter pencarian</string>
+    <string name="mobile_search_filter_type">Jenis</string>
+    <string name="mobile_search_filter_all">Semua</string>
+    <string name="mobile_search_filter_videos">Video</string>
+    <string name="mobile_search_filter_shorts">Shorts</string>
+    <string name="mobile_search_filter_channels">Channel</string>
+    <string name="mobile_search_filter_playlists">Playlist</string>
+    <string name="mobile_search_filter_movies">Film</string>
+    <string name="mobile_search_filter_duration">Durasi</string>
+    <string name="mobile_search_filter_any">Bebas</string>
+    <string name="mobile_search_filter_under_3">Di bawah 3 menit</string>
+    <string name="mobile_search_filter_3_20">3 - 20 menit</string>
+    <string name="mobile_search_filter_over_20">Di atas 20 menit</string>
+    <string name="mobile_search_filter_upload_date">Tanggal upload</string>
+    <string name="mobile_search_filter_anytime">Kapan saja</string>
+    <string name="mobile_search_filter_today">Hari ini</string>
+    <string name="mobile_search_filter_this_week">Minggu ini</string>
+    <string name="mobile_search_filter_this_month">Bulan ini</string>
+    <string name="mobile_search_filter_this_year">Tahun ini</string>
+    <string name="mobile_search_filter_recent">Baru diupload</string>
+    <string name="mobile_search_filter_prioritize">Prioritaskan</string>
+    <string name="mobile_search_filter_relevance">Relevansi</string>
+    <string name="mobile_search_filter_popularity">Popularitas</string>
+    <string name="mobile_search_filter_features">Fitur</string>
+    <string name="mobile_search_filter_live">Live</string>
+    <string name="mobile_search_filter_subtitles">Subtitle/CC</string>
+    <string name="mobile_search_filter_creative_commons">Creative Commons</string>
+    <string name="mobile_search_filter_location">Lokasi</string>
+    <string name="mobile_search_filter_purchased">Dibeli</string>
+    <string name="mobile_search_filter_apply">Terapkan</string>
+    <string name="mobile_search_no_results">Tidak ada hasil untuk “%1$s”</string>
+    <string name="mobile_search_error">Tidak dapat memuat hasil.</string>
+    <string name="mobile_channel_tab_videos">Video</string>
+    <string name="mobile_channel_tab_more">Lainnya</string>
+
+    <!-- Tab navigasi bawah -->
+    <string name="mobile_nav_you">Anda</string>
+    <string name="mobile_nav_hint_tabs">Kustomisasi tab  ›</string>
+    <string name="mobile_nav_hint_change">Ubah</string>
+    <string name="mobile_nav_hint_confirm_title">Kustomisasi tab?</string>
+    <string name="mobile_nav_hint_confirm_body">Membuka Setelan untuk memilih dan mengatur tab pada bilah bawah.</string>
+    <string name="mobile_nav_hint_confirm_open">Buka</string>
+    <string name="mobile_nav_subs">Langganan</string>
+    <string name="mobile_subs_all_channels">Semua langganan</string>
+    <string name="mobile_you_explore">Eksplorasi</string>
+    <string name="mobile_you_library">Koleksi</string>
+    <string name="mobile_you_watch_later">Tonton nanti</string>
+    <string name="mobile_you_liked_videos">Video yang disukai</string>
+
+    <!-- Tautan eksternal -->
+    <string name="mobile_no_browser">Tidak ada aplikasi yang ditemukan untuk membuka tautan ini</string>
+
+    <!-- Penyandingan perangkat pendamping / remote control -->
+    <string name="mobile_add_device_title">Sandingkan perangkat</string>
+    <string name="mobile_add_device_done">Selesai</string>
+
+    <!-- Kualitas, audio, subtitle, kecepatan, dan masuk -->
+    <string name="mobile_quality_title">Kualitas</string>
+    <string name="mobile_quality_auto">Otomatis (direkomendasikan)</string>
+    <string name="mobile_audio_default">Default</string>
+    <string name="mobile_audio_role_original">asli</string>
+    <string name="mobile_audio_role_dubbed">sulih suara</string>
+    <string name="mobile_audio_role_auto_dubbed">sulih suara otomatis</string>
+    <string name="mobile_audio_role_descriptive">deskripsi audio</string>
+    <string name="mobile_audio_track_toast">Trek audio: %1$s</string>
+
+    <string name="mobile_captions_off">Nonaktifkan subtitle</string>
+    <string name="mobile_captions_empty">Tidak ada subtitle untuk video ini</string>
+    <string name="mobile_captions_style">Gaya &amp; ukuran teks</string>
+    <string name="mobile_captions_on_toast">Subtitle aktif (%1$s)</string>
+    <string name="mobile_captions_off_toast">Subtitle nonaktif</string>
+
+    <string name="mobile_speed_normal">Normal</string>
+    <string name="mobile_speed_more">Kecepatan lainnya</string>
+    <string name="mobile_speed_toast">Kecepatan pemutaran: %1$s</string>
+    <string name="mobile_signin_title">Masuk</string>
+    <string name="mobile_signin_lead">Hubungkan akun Google Anda untuk mendapatkan langganan, playlist, dan riwayat.</string>
+    <string name="mobile_signin_step1_title">Ketuk \u201cLanjutkan dengan Google\u201d</string>
+    <string name="mobile_signin_step1_caption">Halaman masuk Google akan terbuka di sini.</string>
+    <string name="mobile_signin_step2_title">Pilih akun Anda dan izinkan akses</string>
+    <string name="mobile_signin_step2_caption">Halaman mungkin menyebut TV atau perangkat lain \u2014 itu hal wajar: Vuzee masuk dengan cara yang sama seperti TV, sehingga kata sandi Anda tidak pernah menyentuh aplikasi ini.</string>
+    <string name="mobile_signin_step3_title">Kembali ke YouTube</string>
+    <string name="mobile_signin_step3_caption">Proses masuk selesai otomatis \u2014 tidak perlu melakukan apa pun lagi.</string>
+    <string name="mobile_signin_code_label">Google akan menampilkan kode ini \u2014 pastikan cocok:</string>
+    <string name="mobile_signin_copy_hint">Ketuk kode untuk menyalin</string>
+    <string name="mobile_signin_code_copied">Kode disalin ke papan klip</string>
+    <string name="mobile_signin_open_button">Lanjutkan dengan Google</string>
+    <string name="mobile_signin_manual_hint">Tombol tidak berfungsi? Buka alamat ini di browser apa saja lalu masukkan kodenya:</string>
+    <string name="mobile_signin_notification">Sedang masuk dengan Google\u2026</string>
+    <string name="mobile_signin_waiting_title">Menunggu Google\u2026</string>
+    <string name="mobile_signin_waiting_caption">Selesaikan di halaman Google: pilih akun Anda dan izinkan akses. Anda akan masuk di sini secara otomatis.</string>
+    <string name="mobile_signin_reopen_button">Buka ulang halaman masuk</string>
+    <string name="mobile_signin_success">Anda sudah masuk!</string>
+    <string name="mobile_signin_error">Tidak dapat menyelesaikan proses masuk. Periksa koneksi Anda dan coba lagi — Anda akan mendapatkan kode baru.</string>
+    <string name="mobile_signin_retry_button">Coba lagi</string>
+
+    <!-- Lembar akun -->
+    <string name="mobile_accounts_title">Akun</string>
+    <string name="mobile_accounts_signed_out">Gunakan tanpa akun</string>
+    <string name="mobile_accounts_sign_out">Keluar</string>
+    <string name="mobile_accounts_tab_main">Akun utama</string>
+    <string name="mobile_accounts_tab_web">Akun web</string>
+    <string name="mobile_accounts_add">Tambahkan akun</string>
+    <string name="mobile_accounts_sign_out_title">Keluar?</string>
+    <string name="mobile_accounts_sign_out_confirm">%1$s akan dihapus dari perangkat ini. Anda dapat masuk kembali kapan saja.</string>
+
+    <!-- Status kosong / perlu masuk / error -->
+    <string name="mobile_empty_signin_section">Masuk untuk melihat %1$s Anda</string>
+    <string name="mobile_empty_signin_generic">Masuk untuk melihat konten ini</string>
+    <string name="mobile_empty_signin_subscriptions">Masuk untuk melihat langganan Anda</string>
+    <string name="mobile_empty_signin_channels">Masuk untuk melihat channel yang Anda ikuti</string>
+    <string name="mobile_empty_signin_playlists">Masuk untuk melihat playlist Anda</string>
+    <string name="mobile_empty_signin_my_videos">Masuk untuk melihat video Anda</string>
+    <string name="mobile_empty_signin_history">Masuk untuk melihat riwayat tontonan Anda</string>
+    <string name="mobile_empty_signin_notifications">Masuk untuk melihat notifikasi Anda</string>
+    <string name="action_signin">Masuk</string>
+    <string name="mobile_empty_generic">Belum ada yang bisa ditampilkan di sini</string>
+    <string name="mobile_empty_subscriptions">Video dari channel yang Anda langgani akan muncul di sini</string>
+    <string name="mobile_empty_my_videos">Upload publik Anda muncul di sini. YouTube menyembunyikan video pribadi dan tidak publik dari metode masuk TV yang digunakan Vuzee.</string>
+    <string name="mobile_empty_no_connection">Tidak ada koneksi. Periksa jaringan Anda dan coba lagi.</string>
+    <string name="mobile_page_load_error">Tidak dapat memuat halaman ini.</string>
+    <string name="mobile_load_more_error">Tidak dapat memuat lebih banyak.</string>
+    <string name="mobile_refresh_error">Tidak dapat memuat ulang.</string>
+
+    <!-- Pemutar mini & menu kartu -->
+    <string name="mobile_mini_play_pause">Putar atau jeda</string>
+    <string name="mobile_mini_expand">Perluas pemutar</string>
+    <string name="pin_playlist">Simpan playlist ke Anda</string>
+    <string name="pin_channel">Sematkan channel ke Anda</string>
+    <string name="pinned_to_sidebar">Disematkan ke Anda</string>
+    <string name="unpin_from_sidebar">Lepas sematan dari Anda</string>
+    <string name="unpin_playlist">Hapus dari playlist tersimpan</string>
+    <string name="unpinned_from_sidebar">Sematan dilepas dari Anda</string>
+    <string name="subscribe_to_channel">Berlangganan</string>
+    <string name="unsubscribe_from_channel">Berhenti berlangganan</string>
+    <string name="subscribe_unsubscribe_from_channel">Berlangganan atau berhenti berlangganan</string>
+    <string name="share_link">Bagikan</string>
+    <string name="mobile_you_pinned">Disematkan</string>
+    <string name="mobile_you_pinned_channels">Channel disematkan</string>
+    <string name="mobile_you_saved_playlists">Playlist tersimpan</string>
+    <string name="mobile_playlist_save">Simpan playlist</string>
+    <string name="mobile_playlist_unsave">Hapus dari playlist tersimpan</string>
+    <string name="mobile_playlist_saved">Disimpan ke Anda</string>
+    <string name="mobile_playlist_unsaved">Dihapus dari playlist tersimpan</string>
+    <string name="pin_unpin_from_sidebar">Sematkan ke Anda</string>
+    <string name="mobile_settings_experimental">Eksperimental</string>
+    <string name="mobile_settings_gestures">Gestur</string>
+    <string name="mobile_settings_gesture_brightness">Geser untuk kecerahan</string>
+    <string name="mobile_settings_gesture_brightness_summary">Naik dan turun di sisi kiri video layar penuh</string>
+    <string name="mobile_settings_gesture_volume">Geser untuk volume</string>
+    <string name="mobile_settings_gesture_volume_summary">Naik dan turun di sisi kanan video layar penuh</string>
+    <string name="mobile_settings_gesture_seek">Geser untuk melompat</string>
+    <string name="mobile_settings_gesture_seek_summary">Ke samping pada video</string>
+    <string name="mobile_settings_double_tap_seek">Ketuk dua kali untuk melompat</string>
+    <string name="subscribed_to_channel">Sudah berlangganan</string>
+    <string name="unsubscribed_from_channel">Berhenti berlangganan</string>
+    <string name="mobile_player_settings">Setelan</string>
+    <string name="mobile_more_options_for">Opsi lainnya untuk %1$s</string>
+    <string name="mobile_comment_likes">%1$s suka</string>
+    <string name="mobile_comment_gif">GIF</string>
+    <string name="mobile_mini_close">Tutup pemutar</string>
+
+    <!-- Penyiapan awal -->
+    <string name="mobile_first_run_setup">Penyiapan sekali saja — menyiapkan YouTube…</string>
+
+    <!-- Transmisi ke TV -->
+    <string name="mobile_cast_button">Transmisikan ke TV</string>
+    <string name="mobile_cast_picker_title">Transmisikan ke</string>
+    <string name="mobile_cast_searching">Mencari perangkat…</string>
+    <string name="mobile_cast_empty">Tidak ada perangkat yang ditemukan di jaringan Wi-Fi ini</string>
+    <string name="mobile_cast_subtitle_no_ads">Kontrol kualitas di ponsel Anda</string>
+    <string name="mobile_cast_subtitle_youtube_app">YouTube atau Vuzee TV / SmartTube TV di TV</string>
+    <string name="mobile_cast_chooser_title">Transmisikan ke %1$s</string>
+    <string name="mobile_cast_option_direct_title">Transmisi langsung</string>
+    <string name="mobile_cast_option_direct_subtitle">Kualitas dikontrol dari ponsel Anda · tanpa subtitle</string>
+    <string name="mobile_cast_option_app_title">Putar melalui aplikasi TV</string>
+    <string name="mobile_cast_option_app_subtitle">Diperlukan untuk live dan subtitle · kualitas dikontrol dengan remote TV</string>
+    <string name="mobile_cast_connecting_youtube_app">Menghubungkan ke aplikasi YouTube di TV…</string>
+    <string name="mobile_cast_direct_live_unsupported">Siaran langsung memerlukan YouTube atau Vuzee TV / SmartTube TV di TV</string>
+    <string name="mobile_cast_direct_incompatible">Video ini tidak dapat ditransmisikan langsung (tidak ada format yang didukung TV)</string>
+    <string name="mobile_cast_direct_load_failed">Tidak dapat menyiapkan video ini untuk transmisi langsung</string>
+    <string name="mobile_cast_direct_no_wifi">Transmisi langsung memerlukan ponsel dan TV berada di Wi-Fi yang sama</string>
+    <string name="mobile_cast_link_code">Tautkan dengan kode TV</string>
+    <string name="mobile_cast_car">Mobil</string>
+    <string name="mobile_cast_car_subtitle">MeeTune melanjutkan pemutaran di mobil</string>
+    <string name="mobile_cast_car_playing">Diputar di mobil</string>
+    <string name="mobile_cast_link_code_subtitle">Berfungsi dengan YouTube dan Vuzee TV / SmartTube TV</string>
+    <string name="mobile_cast_code_hint">Kode 12 digit</string>
+    <string name="mobile_cast_code_title">Tautkan TV</string>
+    <string name="mobile_cast_code_app_label">Aplikasi TV</string>
+    <string name="mobile_cast_code_choose_app">Pilih aplikasi yang terbuka di TV Anda.</string>
+    <string name="mobile_cast_code_open_smarttube">Di Vuzee TV / SmartTube TV pada TV Anda, buka:</string>
+    <string name="mobile_cast_code_open_youtube">Di YouTube pada TV Anda, buka:</string>
+    <string name="mobile_cast_code_find">Temukan kodenya di salah satu aplikasi TV:</string>
+    <string name="mobile_cast_code_youtube_path">Setelan → Tautkan dengan kode TV</string>
+    <string name="mobile_cast_code_smarttube_path">Setelan → Remote control</string>
+    <string name="mobile_cast_code_helper">Tanda hubung dan spasi diperbolehkan</string>
+    <string name="mobile_cast_code_smarttube_benefit">Tips: dengan Vuzee TV / SmartTube TV, Anda mendapatkan kontrol kualitas dan subtitle di TV.</string>
+    <string name="mobile_cast_code_positive">Tautkan</string>
+    <string name="mobile_cast_code_invalid">Kode harus terdiri dari 12 digit</string>
+    <string name="mobile_cast_pairing">Menautkan dengan TV…</string>
+    <string name="mobile_cast_pair_failed">Tidak dapat menautkan dengan kode tersebut. Periksa kembali dan coba lagi.</string>
+    <string name="mobile_cast_connecting">Menghubungkan ke %1$s…</string>
+    <string name="mobile_cast_launch_failed">Tidak dapat menjangkau aplikasi YouTube di TV. Coba “Tautkan dengan kode TV”.</string>
+    <string name="mobile_cast_unavailable">Transmisi belum tersedia di versi ini</string>
+    <string name="mobile_cast_playing_on">Diputar di %1$s</string>
+    <string name="mobile_cast_disconnect">Putuskan sambungan</string>
+    <string name="mobile_cast_channel_name">Transmisi</string>
+    <string name="mobile_cast_channel_desc">Kontrol untuk sesi transmisi TV</string>
+    <string name="mobile_cast_fallback_switching">Mencoba YouTube di TV…</string>
+    <string name="mobile_cast_trying_smarttube">Mencoba Vuzee TV / SmartTube TV di TV…</string>
+    <string name="mobile_cast_trying_direct">Mencoba transmisi langsung…</string>
+    <string name="mobile_cast_trying_saved">Mencoba aplikasi TV yang tersimpan…</string>
+    <string name="mobile_cast_checking_ad_free">Memeriksa TV…</string>
+    <string name="mobile_cast_smarttube_title">Vuzee TV / SmartTube TV</string>
+    <string name="mobile_cast_smarttube_subtitle">Vuzee TV / SmartTube TV · ponsel Anda bisa ditinggal</string>
+    <string name="mobile_cast_youtube_title">YouTube</string>
+    <string name="mobile_cast_youtube_subtitle">YouTube · cadangan</string>
+    <string name="mobile_cast_unknown_title">Aplikasi TV tersimpan</string>
+    <string name="mobile_cast_unknown_subtitle">Aplikasi TV tidak dikenali · pilih ⋮ untuk mengaturnya</string>
+    <string name="mobile_cast_identify_app">Kode ini berasal dari aplikasi TV mana?</string>
+    <string name="mobile_cast_onboarding_title">Punya Vuzee TV / SmartTube TV di TV Anda?</string>
+    <string name="mobile_cast_onboarding_body">Sandingkan sekali dan video yang Anda transmisikan akan terbuka di Vuzee TV / SmartTube TV.</string>
+    <string name="mobile_cast_pair_smarttube">Sandingkan Vuzee TV / SmartTube TV</string>
+    <string name="mobile_cast_receiver_no_playback">Aplikasi TV tidak memulai pemutaran</string>
+    <string name="mobile_cast_switching_tv_app">Membuka kontrol YouTube di TV…</string>
+    <string name="mobile_cast_choose_method">Pilih metode transmisi</string>
+    <string name="mobile_cast_more_options">Opsi pemutaran TV</string>
+    <string name="mobile_cast_controls_title">Opsi pemutaran TV</string>
+    <string name="mobile_cast_direct_summary">Transmisi langsung · kualitas dari ponsel ini · subtitle memerlukan aplikasi TV</string>
+    <string name="mobile_cast_app_summary">Aplikasi TV · subtitle dari ponsel ini · kualitas dari remote TV</string>
+    <string name="mobile_cast_quality_auto_1080">Otomatis (hingga 1080p)</string>
+    <string name="mobile_cast_quality_cap">Hingga %1$dp</string>
+    <string name="mobile_cast_quality_tv_remote">Gunakan remote TV</string>
+    <string name="mobile_cast_subtitles_need_tv_app">Beralih ke aplikasi TV</string>
+    <string name="mobile_cast_quality_receiver_help">Pilih kualitas dari setelan pemutar di TV Anda.</string>
+    <string name="mobile_cast_subtitles_sent">Pilihan subtitle dikirim ke TV</string>
+    <string name="mobile_cast_subtitles_failed">Tidak dapat mengubah subtitle pada penerima ini</string>
+    <string name="mobile_cast_switch_subtitles_title">Gunakan aplikasi TV untuk subtitle?</string>
+    <string name="mobile_cast_switch_subtitles_message">Aplikasi TV mendukung subtitle dan mengontrol kualitas dengan remote TV. Kami mencoba Vuzee TV / SmartTube TV yang tersanding lebih dulu, lalu YouTube.</string>
+    <string name="mobile_cast_switch_subtitles_positive">Beralih</string>
+    <string name="mobile_cast_tv_volume_label">Volume TV</string>
+
+    <!-- Unduhan & umpan balik halaman tonton -->
+    <string name="mobile_sign_in_to_rate">Masuk untuk menyukai atau tidak menyukai video</string>
+    <string name="mobile_subscribed_to">Berlangganan %1$s</string>
+    <string name="mobile_unsubscribed_from">Berhenti berlangganan %1$s</string>
+    <string name="mobile_subscribed">Sudah berlangganan</string>
+    <string name="mobile_unsubscribed">Berhenti berlangganan</string>
+    <string name="mobile_undo">Urungkan</string>
+    <string name="mobile_liked">Ditambahkan ke Video yang disukai</string>
+    <string name="mobile_like_removed">Dihapus dari Video yang disukai</string>
+    <string name="mobile_disliked">Anda tidak menyukai video ini</string>
+    <string name="mobile_dislike_removed">Tanda tidak suka dihapus</string>
+    <string name="mobile_rate_not_ready">Masih memuat video ini. Coba lagi sebentar lagi.</string>
+    <string name="mobile_rating_not_saved">Tidak dapat menyimpan penilaian Anda. Periksa koneksi Anda dan coba lagi.</string>
+    <string name="mobile_download_started">Unduhan dimulai</string>
+    <string name="mobile_download_started_size">Unduhan dimulai • %1$s</string>
+    <string name="mobile_download_done">Diunduh</string>
+    <string name="mobile_download_done_size">Diunduh • %1$s</string>
+    <string name="mobile_download_already_here">Sudah diunduh</string>
+    <string name="mobile_download_view">Lihat</string>
+    <string name="mobile_download_preparing">Menyiapkan unduhan…</string>
+    <string name="mobile_download_unavailable">Video ini tidak dapat diunduh</string>
+    <string name="mobile_download_unavailable_live">Siaran langsung tidak dapat diunduh</string>
+    <string name="mobile_download_audio_only">Hanya audio</string>
+    <string name="mobile_download_part">Unduh sebagian</string>
+    <string name="mobile_download_part_description">Pilih waktu mulai dan selesai</string>
+    <string name="mobile_download_chapter">Unduh bab</string>
+    <string name="mobile_download_chapter_count">%1$d bab tersedia</string>
+    <string name="mobile_download_chapter_pick">Pilih bab</string>
+    <string name="mobile_download_chapter_title">Unduh bab: %1$s</string>
+    <string name="mobile_download_part_start">Mulai</string>
+    <string name="mobile_download_part_end">Selesai</string>
+    <string name="mobile_download_part_next">Berikutnya</string>
+    <string name="mobile_download_part_invalid">Gunakan format waktu seperti 1:30, selesai setelah mulai</string>
+    <string name="mobile_download_part_title">Unduh %1$s</string>
+    <string name="mobile_download_part_note">Hanya bagian ini yang diunduh. Di atas 1080p, seluruh video diunduh dulu lalu dipotong.</string>
+    <string name="mobile_download_already">sudah diunduh</string>
+    <string name="mobile_download_state_queued">Menunggu untuk mengunduh</string>
+    <string name="mobile_download_state_downloading">Mengunduh · %1$d%% · %2$s dari %3$s</string>
+    <string name="mobile_download_state_downloading_bytes">Mengunduh · %1$s</string>
+    <string name="mobile_download_time_left">Sisa %1$s</string>
+    <string name="mobile_download_state_processing">Menyelesaikan…</string>
+    <string name="mobile_download_error_generic">Unduhan gagal. Ketuk untuk mencoba lagi.</string>
+    <string name="mobile_download_error_space">Penyimpanan tidak cukup untuk menyimpannya. Kosongkan sebagian ruang lalu ketuk untuk mencoba lagi.</string>
+    <string name="mobile_download_error_save">Berhasil diunduh, tetapi gagal menyimpan video (%1$s). Ketuk untuk mencoba lagi.</string>
+    <string name="mobile_download_error_detail">Unduhan gagal (%1$s). Ketuk untuk mencoba lagi.</string>
+    <string name="mobile_download_error_link">Tautan unduhan kedaluwarsa. Ketuk untuk mencoba lagi.</string>
+    <string name="mobile_download_done_title">Unduhan selesai</string>
+    <string name="mobile_download_open_folder">Buka di folder</string>
+    <string name="mobile_download_saved_in">Disimpan di %1$s</string>
+    <string name="mobile_download_retry">Coba unduh lagi</string>
+    <string name="mobile_download_folder">Folder unduhan</string>
+    <string name="mobile_download_folder_video">Folder video</string>
+    <string name="mobile_download_folder_audio">Folder musik</string>
+    <string name="mobile_download_folder_title">Menyimpan ke: %1$s</string>
+    <string name="mobile_download_folder_internal">Penyimpanan internal</string>
+    <string name="mobile_download_folder_choose">Pilih folder</string>
+    <string name="mobile_download_folder_use_default">Gunakan folder default</string>
+    <string name="mobile_download_folder_set">Unduhan disimpan ke %1$s</string>
+    <string name="mobile_download_folder_failed">Tidak dapat menggunakan folder tersebut</string>
+    <string name="mobile_download_cancel">Batalkan unduhan</string>
+    <string name="mobile_download_delete">Hapus unduhan</string>
+    <string name="mobile_download_file_missing">File yang diunduh sudah tidak ada di perangkat ini</string>
+    <string name="mobile_download_pill_downloaded">Diunduh</string>
+    <string name="mobile_downloads_empty">Video yang Anda unduh akan muncul di sini.\nGunakan Unduh di menu video atau di halaman tonton.</string>
+    <string name="mobile_download_badge_queued">Dalam antrean</string>
+    <string name="mobile_download_badge_downloading">Mengunduh</string>
+    <string name="mobile_download_badge_failed">Gagal</string>
+    <string name="mobile_download_pause">Jeda unduhan</string>
+    <string name="mobile_download_resume">Lanjutkan unduhan</string>
+    <string name="mobile_download_action_pause">Jeda</string>
+    <string name="mobile_download_state_paused">Dijeda · %1$d%% · %2$s dari %3$s</string>
+    <string name="mobile_download_badge_paused">Dijeda</string>
+    <string name="mobile_download_channel_name">Unduhan</string>
+    <string name="mobile_download_channel_desc">Progres unduhan video</string>
+
+    <!-- Pembaruan aplikasi -->
+    <string name="mobile_update_checking">Memeriksa pembaruan…</string>
+    <string name="mobile_update_up_to_date">YouTube sudah versi terbaru</string>
+    <string name="mobile_update_version">Versi %1$s</string>
+    <string name="mobile_update_check_failed_title">Tidak dapat memeriksa pembaruan</string>
+    <string name="mobile_update_check_failed_body">Periksa koneksi Anda dan coba lagi.</string>
+    <string name="mobile_update_available_title">Pembaruan tersedia</string>
+    <string name="mobile_update_app_version">YouTube %1$s</string>
+    <string name="mobile_update_app_version_size">YouTube %1$s · %2$s</string>
+    <string name="mobile_update_metered">Anda menggunakan data seluler.</string>
+    <string name="mobile_update_whats_new_in">Yang baru di %1$s</string>
+    <string name="mobile_update_release_notes">Catatan rilis lengkap</string>
+    <string name="mobile_update_later">Nanti</string>
+    <string name="mobile_update_dont_ask">Jangan tanya lagi</string>
+    <string name="mobile_update_dont_ask_done">Mengerti. Perbarui kapan saja dari tab Anda atau Setelan › Tentang.</string>
+    <string name="mobile_settings_update_prompt">Pop-up pembaruan</string>
+    <string name="mobile_settings_update_prompt_summary">Tanyakan untuk memperbarui saat versi baru tersedia</string>
+    <string name="mobile_update_update">Perbarui</string>
+    <string name="mobile_update_downloading_title">Mengunduh pembaruan</string>
+    <string name="mobile_update_progress">%1$s dari %2$s</string>
+    <string name="mobile_update_cancel">Batal</string>
+    <string name="mobile_update_download_failed_title">Unduhan tidak selesai</string>
+    <string name="mobile_update_download_failed_body">Coba lagi, atau dapatkan Vuzee %1$s dari GitHub.</string>
+    <string name="mobile_update_install_failed_title">Tidak dapat membuka pemasang</string>
+    <string name="mobile_update_github">Buka GitHub</string>
+    <string name="mobile_update_try_again">Coba lagi</string>
+    <string name="mobile_update_ready_title">Siap dipasang</string>
+    <string name="mobile_update_install">Pasang</string>
+    <string name="mobile_update_permission_title">Izinkan Vuzee memasang pembaruan</string>
+    <string name="mobile_update_permission_body">Android hanya menanyakan ini sekali. Di layar berikutnya, aktifkan “Izinkan dari sumber ini”, lalu kembali: pembaruan akan langsung dipasang.</string>
+    <string name="mobile_update_open_settings">Buka setelan</string>
+    <string name="mobile_update_not_now">Nanti saja</string>
+    <string name="mobile_update_done">Selesai</string>
+    <string name="mobile_update_whats_new">Yang baru</string>
+    <string name="mobile_update_updated">Diperbarui ke Vuzee %1$s</string>
+    <string name="mobile_update_downloaded">Pembaruan diunduh</string>
+    <string name="mobile_update_row_available">Pembaruan tersedia</string>
+    <string name="mobile_update_row_downloading">Mengunduh pembaruan</string>
+    <string name="mobile_update_row_downloading_percent">Vuzee %1$s · %2$d%%</string>
+    <string name="mobile_update_row_ready">Pembaruan siap dipasang</string>
+    <string name="mobile_update_channel_name">Pembaruan aplikasi</string>
+    <string name="mobile_update_channel_desc">Mengunduh pembaruan Vuzee</string>
+    <string name="mobile_new_uploads_channel">Upload baru</string>
+    <string name="mobile_new_uploads_channel_desc">Video baru dari channel yang Anda langgani</string>
+    <string name="mobile_channel_bell">Notifikasi untuk channel ini</string>
+    <string name="mobile_channel_bell_on">Notifikasi aktif untuk channel ini</string>
+    <string name="mobile_channel_bell_off">Notifikasi nonaktif untuk channel ini</string>
+    <string name="mobile_channel_bell_on_done">Video baru dari %1$s akan memberitahu Anda</string>
+    <string name="mobile_channel_bell_off_done">Tidak ada lagi notifikasi dari %1$s</string>
+    <string name="mobile_channel_bell_on_master_off">Notifikasi upload baru dinonaktifkan di Setelan</string>
+    <string name="mobile_channel_bell_turn_on">Aktifkan</string>
+    <string name="mobile_update_notify_channel">Versi baru</string>
+    <string name="mobile_update_notify_channel_desc">Saat versi baru Vuzee tersedia</string>
+    <string name="mobile_update_notify_title">Pembaruan baru tersedia ✨</string>
+    <string name="mobile_update_notify_text">Vuzee %1$s telah hadir. Ketuk untuk melihat yang baru</string>
+    <string name="mobile_update_notify_love">Dibuat dengan sepenuh hati dan beberapa malam tanpa tidur. Jika Vuzee membuat hari Anda sedikit lebih baik, secangkir kopi ☕ akan membantu menjaganya tetap berjalan. Tidak memaksa ❤️</string>
+
+    <!-- Tema -->
+    <string name="mobile_theme">Tema</string>
+    <string name="mobile_theme_system">Default sistem</string>
+    <string name="mobile_theme_light">Terang</string>
+    <string name="mobile_theme_dark">Gelap</string>
+
+    <!-- Tentang & statistik -->
+    <string name="mobile_about_star">Beri bintang Vuzee di GitHub</string>
+    <string name="mobile_about_star_desc">Gratis dan open source. Satu bintang membantu orang lain menemukannya</string>
+    <string name="mobile_about_share">Bagikan Vuzee</string>
+    <string name="mobile_about_share_desc">Kirim tautannya ke orang yang mungkin menyukainya</string>
+    <string name="mobile_about_share_text">Vuzee — klien YouTube untuk ponsel, dibangun di atas SmartTube: %1$s</string>
+    <string name="mobile_about_made_by">Dibuat oleh %1$s</string>
+    <string name="mobile_about_star_short">Bintang</string>
+    <string name="mobile_about_share_short">Bagikan</string>
+    <string name="mobile_about_log_short">Kirim log</string>
+    <string name="mobile_about_creator">Pembuat</string>
+    <string name="mobile_about_coffee_note"><![CDATA[<font color="#FF5F56">●</font> <font color="#FFBD2E">●</font> <font color="#27C93F">●</font><br><br><font color="#4ADE80">$</font> meetube --thank-you<br><font color="#E6EDF3">&#160;&#160;iklan: 0 | sponsor: dilewati</font><br><font color="#8B949E">// dibuat jam 3 pagi dengan kafein murni<br>// traktir kopi? opsional banget :)</font>]]></string>
+    <string name="mobile_stats_today">Hari ini</string>
+    <string name="mobile_stats_hero_label">di Vuzee hari ini</string>
+    <string name="mobile_stats_videos">Video</string>
+    <string name="mobile_stats_week_title">7 hari terakhir · %1$s</string>
+    <string name="mobile_stats_tap">Ketuk batang grafik untuk melihat hari tersebut</string>
+    <string name="mobile_stats_avg">Rata-rata harian</string>
+    <string name="mobile_stats_watched">Ditonton</string>
+    <string name="mobile_stats_day">%1$s: %2$s di Vuzee, %3$s ditonton, %4$s video</string>
+    <string name="mobile_stats_storage_header">Statistik Anda</string>
+    <string name="mobile_stats_delete">Hapus statistik saya</string>
+    <string name="mobile_stats_delete_confirm">Hapus statistik Anda?</string>
+    <string name="mobile_stats_delete_body">Waktu penggunaan, waktu tonton, dan jumlah video untuk setiap hari. Semuanya akan dimulai dari nol lagi.</string>
+    <string name="mobile_stats_private">Statistik Anda (waktu di Vuzee, waktu tonton, video yang diputar) hanya disimpan di ponsel ini. Data tidak pernah diunggah atau dibagikan: tidak ada data yang keluar dari perangkat Anda.</string>
+    <string name="mobile_stats_on_device">🔒 Hanya di ponsel ini. Tidak ada data yang keluar dari perangkat Anda.</string>
+    <plurals name="mobile_stats_delete_summary">
+        <item quantity="other">%d hari tersimpan di ponsel ini</item>
+    </plurals>
+    <string name="mobile_about_tv_badge">BARU</string>
+    <string name="mobile_about_tv_title">Vuzee TV telah hadir 📺</string>
+    <string name="mobile_about_tv_text">Semua yang Anda sukai di sini, kini di layar lebar. Bilah samping kaca, Shorts yang berkilau dalam kartunya sendiri, dan masuk dengan kode. Sofa Anda sudah memanggil.</string>
+    <string name="mobile_about_tv_button">Pasang di TV saya</string>
+    <string name="mobile_about_tv_repo">⭐ Beri bintang di GitHub, atau unduh APK-nya sendiri</string>
+    <string name="mobile_about_tv_shot">Beranda Vuzee TV di TV</string>
+    <string name="mobile_about_reporters">Pelapor masalah</string>
+    <string name="mobile_about_reporters_summary">Terima kasih kepada semua pelapor masalah</string>
+    <string name="mobile_about_reporters_note">Terima kasih kepada semua yang telah melaporkan masalah. Setiap laporan dan ide membuat Vuzee semakin baik.</string>
+    <string name="mobile_about_reporters_loading">Memuat dari GitHub…</string>
+    <string name="mobile_about_reporters_failed">Tidak dapat memuat daftar dari GitHub. Periksa koneksi Anda lalu buka halaman ini lagi.</string>
+    <plurals name="mobile_about_reporters_count">
+        <item quantity="other">%d laporan</item>
+    </plurals>
+    <string name="mobile_about_contributors">Kontributor</string>
+    <string name="mobile_about_contributors_summary">Siapa saja yang membantu membangun Vuzee dan kontribusinya</string>
+    <string name="mobile_about_contributors_code">Kode dan terjemahan</string>
+    <string name="mobile_about_contributors_built_on">Dibangun di atas</string>
+    <string name="mobile_about_credit_zh_tw">Terjemahan Bahasa Tionghoa Tradisional (#14)</string>
+    <string name="mobile_about_credit_ru">Terjemahan Bahasa Rusia (#194)</string>
+    <string name="mobile_about_credit_icons">Ikon aplikasi Red CRT, Chrome Play, Pixel Play, Starry Night, dan GTA VI (#193)</string>
+    <string name="mobile_about_credit_smarttube">SmartTube: pemutar dan backend YouTube yang menjalankan Vuzee</string>
+    <string name="mobile_about_credit_newtube">NewTube: aplikasi ponsel asal mula Vuzee</string>
+    <string name="mobile_about_credit_backdrop">Backdrop: efek kaca cair pada bilah</string>
+    <string name="mobile_about_credit_autoeq">AutoEq: profil koreksi headphone</string>
+
+    <!-- Pemutaran SABR eksperimental -->
+    <string name="sabr_vod_option">Utamakan SABR meskipun tautan berfungsi (eksperimental; VOD berikutnya)</string>
+    <string name="sabr_vod_stopped">Pemutaran SABR eksperimental terhenti. Ketuk putar untuk mencoba lagi, atau nonaktifkan SABR di Setelan.</string>
+
+    <!-- Berikutnya & Shorts -->
+    <string name="mobile_next_in">Berikutnya dalam %1$d</string>
+    <string name="mobile_next_play">Putar sekarang</string>
+    <string name="mobile_next_cancel">Batal</string>
+    <string name="mobile_shorts_mute">Bisukan</string>
+    <string name="mobile_shorts_unmute">Bunyikan</string>
+
+    <!-- Sapaan & kutipan -->
+    <string name="mobile_greet_morning">Selamat pagi</string>
+    <string name="mobile_greet_afternoon">Selamat siang</string>
+    <string name="mobile_greet_evening">Selamat sore</string>
+    <string name="mobile_greet_night">Selamat malam</string>
+    <string-array name="mobile_greet_quotes">
+        <item>“Rahasia untuk maju adalah memulai.”\nMark Twain</item>
+        <item>“Berbuat baik lebih utama daripada sekadar berkata baik.”\nBenjamin Franklin</item>
+        <item>“Tidak masalah seberapa lambat kamu melangkah, asalkan tidak berhenti.”\nConfucius</item>
+        <item>“Perjalanan seribu mil dimulai dari satu langkah.”\nLao Tzu</item>
+        <item>“Kesederhanaan adalah kecanggihan tertinggi.”\nLeonardo da Vinci</item>
+        <item>“Jadilah dirimu sendiri; semua orang lain sudah diambil.”\nOscar Wilde</item>
+        <item>“Apa pun dirimu, jadilah yang terbaik.”\nAbraham Lincoln</item>
+        <item>“Di tengah kesulitan terdapat peluang.”\nAlbert Einstein</item>
+        <item>“Mengenal diri sendiri adalah awal dari segala kebijaksanaan.”\nAristoteles</item>
+        <item>“Kebahagiaan bergantung pada diri kita sendiri.”\nAristoteles</item>
+        <item>“Jalan keluar terbaik selalu dengan melewatinya.”\nRobert Frost</item>
+        <item>“Tidak ada yang akan berhasil kecuali kamu melakukannya.”\nMaya Angelou</item>
+        <item>“Tetaplah lapar, tetaplah merasa bodoh.”\nSteve Jobs</item>
+        <item>“Hidup adalah apa yang terjadi saat kamu sibuk membuat rencana lain.”\nJohn Lennon</item>
+        <item>“Bertindaklah seolah apa yang kamu lakukan membawa perubahan. Memang benar adanya.”\nWilliam James</item>
+        <item>“Renungkan keindahan hidup.”\nMarcus Aurelius</item>
+        <item>“Jangan buang waktu lagi berdebat tentang seperti apa orang baik itu. Jadilah salah satunya.”\nMarcus Aurelius</item>
+        <item>“Keberuntungan adalah saat persiapan bertemu dengan peluang.”\nSeneca</item>
+        <item>“Selagi kita menunggu hidup, hidup terus berlalu.”\nSeneca</item>
+        <item>“Kamu melewatkan setiap tembakan yang tidak pernah kamu ambil.”\nWayne Gretzky</item>
+        <item>“Ubahlah lukamu menjadi kebijaksanaan.”\nOprah Winfrey</item>
+        <item>“Tidak semua yang berkelana itu tersesat.”\nJ. R. R. Tolkien</item>
+        <item>“Satu-satunya cara melakukan pekerjaan hebat adalah mencintai apa yang kamu kerjakan.”\nSteve Jobs</item>
+        <item>“Sedikit demi sedikit, seseorang menempuh perjalanan jauh.”\nJ. R. R. Tolkien</item>
+        <item>“Jika kamu sedang melewati masa sulit, teruslah melangkah.”\nWinston Churchill</item>
+        <item>“Lakukan apa yang kamu bisa, dengan apa yang kamu miliki, di mana pun kamu berada.”\nTheodore Roosevelt</item>
+        <item>“Apa yang kita pikirkan, itulah yang kita wujudkan.”\nBuddha</item>
+        <item>“Setiap momen adalah awal yang baru.”\nT. S. Eliot</item>
+    </string-array>
+
+    <!-- Timer fokus -->
+    <string name="mobile_focus_idle">Timer · %d mnt</string>
+    <string name="mobile_focus_running">Timer · %s</string>
+    <string name="mobile_focus_start">Mulai timer</string>
+    <string name="mobile_focus_stop">Hentikan timer</string>
+    <string name="mobile_focus_started">Timer aktif: %d mnt. Nanti aku ingatkan ya.</string>
+    <string name="mobile_focus_title">Sudah menang, Nak?</string>
+    <plurals name="mobile_focus_message">
+        <item quantity="other">Waktu %d menitmu sudah habis. Saatnya fokus. Video-videonya tidak akan ke mana-mana, janji.</item>
+    </plurals>
+    <string name="mobile_focus_win">Ya, mulai fokus</string>
+    <string name="mobile_focus_snooze">5 mnt lagi</string>
+    <string name="mobile_focus_won">Nah, itu baru anakku. Semangat!</string>
+    <string name="mobile_focus_snoozed">5 menit ya. Aku hitung.</string>
+    <string name="mobile_focus_snoozed_again">Lagi? Oke, 5 menit terakhir. Mungkin.</string>
+    <string name="mobile_focus_custom_title">Timer kustom</string>
+    <string name="mobile_focus_custom_hint">Menit (1 sampai 600)</string>
+    <string name="mobile_shorts_clean_on">Tombol disembunyikan. Tekan lama untuk menampilkannya lagi</string>
+    <string name="mobile_shorts_clean_off">Tombol ditampilkan lagi. Tekan lama untuk menyembunyikannya</string>
+    <string name="mobile_shorts_clean_tip">Tips: tekan lama pada Shorts untuk menyembunyikan tombolnya</string>
+    <string name="mobile_player_most_replayed">Paling sering diputar ulang</string>
+    <string name="mobile_download_subtitles">Subtitle</string>
+    <string name="mobile_download_subtitles_off">Nonaktif</string>
+    <string name="mobile_download_subtitles_current">Dipilih</string>
+
+    <!-- Widget -->
+    <string name="mobile_widget_now_playing">Sedang diputar</string>
+    <string name="widget_now_playing_desc">Video yang sedang diputar beserta kontrolnya</string>
+    <string name="widget_nothing_playing">Tidak ada yang diputar. Ketuk untuk membuka</string>
+    <string name="widget_previous">Sebelumnya</string>
+    <string name="widget_play_pause">Putar atau jeda</string>
+    <string name="widget_next">Berikutnya</string>
+    <string name="mobile_widget_quick_actions">Tindakan cepat</string>
+    <string name="widget_quick_actions_desc">Cara tercepat untuk mencari dan membuka Vuzee</string>
+    <string name="widget_search_hint">Cari di Vuzee</string>
+    <string name="widget_voice">Pencarian suara</string>
+    <string name="mobile_settings_you_hide_email">Sembunyikan email</string>
+    <string name="mobile_settings_you_hide_email_summary">Hanya nama Anda yang tampil di bagian atas tab Anda</string>
+
+    <!-- Tanya tentang video ini (Gemini) -->
+    <string name="mobile_ask">Tanya</string>
+    <string name="mobile_ask_title">Tanya tentang video ini</string>
+    <string name="mobile_ask_note">AI bisa membuat kesalahan, jadi periksa kembali jawabannya.</string>
+    <string name="mobile_ask_hint">Ajukan pertanyaan…</string>
+    <string name="mobile_ask_send">Kirim</string>
+    <string name="mobile_ask_summarize">Ringkas video ini</string>
+    <string name="mobile_ask_summarize_prompt">Ringkas video ini.</string>
+    <string name="mobile_ask_points">Apa saja poin utamanya?</string>
+    <string name="mobile_ask_summarize_in">Ringkas dalam %1$s</string>
+    <string name="mobile_ask_summarize_in_prompt">Ringkas video ini dalam %1$s.</string>
+    <string name="mobile_ask_save">Simpan chat ini bersama video</string>
+    <string name="mobile_ask_unsave">Hapus chat tersimpan</string>
+    <string name="mobile_ask_saved">Chat disimpan bersama video ini</string>
+    <string name="mobile_ask_unsaved">Chat tersimpan dihapus</string>
+    <string name="mobile_ask_thinking">Berpikir…</string>
+    <string name="mobile_ask_failed">Gemini tidak menjawab. Periksa koneksi Anda dan coba lagi.</string>
+    <string name="mobile_ask_bad_key">Kunci Gemini tersebut tidak berfungsi. Tempel kunci baru di Setelan, Lanjutan, Kunci API Gemini.</string>
+    <string name="mobile_ask_busy">Batas gratis Gemini sedang habis untuk saat ini. Coba lagi dalam satu menit.</string>
+    <string name="mobile_ask_setup">Jawaban berasal dari Gemini menggunakan kunci API gratis Anda sendiri. Dapatkan di Google AI Studio, lalu tempel di bawah.</string>
+    <string name="mobile_ask_get_key">Dapatkan kunci gratis</string>
+    <string name="mobile_ask_key_hint">Tempel kunci API Gemini Anda</string>
+
+    <!-- Notifikasi -->
+    <string name="mobile_notifications_title">Notifikasi</string>
+    <string name="mobile_notifications_all">Semua</string>
+    <string name="mobile_notifications_comments">Komentar</string>
+    <string name="mobile_notifications_mentions">Sebutan</string>
+    <string name="mobile_notifications_today">Hari ini</string>
+    <string name="mobile_notifications_week">Minggu ini</string>
+    <string name="mobile_notifications_older">Lebih lama</string>
+    <string name="mobile_notifications_empty">Belum ada notifikasi di sini</string>
+    <string name="mobile_notifications_signin">Masuk ke YouTube di web untuk melihat notifikasi Anda</string>
+    <string name="mobile_notifications_account_note">Notifikasi di sini dibaca menggunakan akun web ini</string>
+    <string name="mobile_notifications_history">Riwayat notifikasi</string>
+    <string name="mobile_notifications_history_clear">Hapus semua</string>
+    <string name="mobile_notifications_history_clear_confirm">Hapus semua riwayat notifikasi?</string>
+    <string name="mobile_notifications_history_empty">Tidak ada notifikasi yang terlewat. Upload baru yang diberitahukan Vuzee tersimpan di sini selama sehari.</string>
+    <string name="mobile_notifications_history_deleted">Dihapus dari riwayat</string>
+    <string name="mobile_player_video_codec">Codec video</string>
+    <string name="mobile_player_video_filters">Filter video</string>
+    <string name="mobile_player_filter_compare">Bandingkan filter</string>
+    <string name="mobile_player_filter_comparing">Asli (membandingkan)</string>
+    <string name="mobile_player_filter_applied">Filter aktif</string>
+    <string name="mobile_settings_preferred_codec">Codec video pilihan</string>
+    <string name="mobile_quality_more_codecs">Codec &amp; semua stream…</string>
+</resources>

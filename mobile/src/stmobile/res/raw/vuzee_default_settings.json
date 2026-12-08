@@ -1,0 +1,196 @@
+{
+  "format": "vuzee-settings",
+  "version": 1,
+  "data": {
+    "general_data": "com.vuzee.android_20261208-123413.zip%OB%null%OB%null%OB%1%OB%false%OB%1%OB% %OB%false%OB%-1%OB%null%OB%false%OB%true%OB%false%OB%null%OB%null%OB%false%OB%-1%OB%null%OB%-1%OB%null%OB%null%OB%null%OB%null%OB%null%OB%false%OB%false%OB%true%OB%false%OB%null%OB% %OB% %OB%true%OB%null%OB%null%OB%false%OB%true%OB%60000%OB%null%OB%false%OB%-1%OB%true%OB%null%OB%null%OB%false%OB%80%OB%-1%OB%false%OB%0%OB%false%OB%null%OB%false%OB%-1%OB%null%OB%null%OB%false%OB%null%OB%false%OB% %OB%2%OB%null%OB%true%OB%null%OB%false%OB% %OB%true%OB%false%OB%null%OB%null%OB%2%OB%-1%OB%-1%OB%null%OB%true",
+    "main_ui_data2": "null%OB%1.0%OB%1.0%OB%1%OB%true%OB%3%OB%0%OB%1%OB%true%OB%false%OB%true%OB%2.0%OB%1014204921324%OB%5%OB%null%OB%0%OB%true%OB%1073741824%AR%2048%AR%67108864%AR%68719476736%AR%64%AR%65536%AR%1%AR%274877906944%AR%8192%AR%32768%AR%17179869184%AR%131072%AR%549755813888%AR%8%AR%32%AR%34359738368%AR%33554432%AR%134217728%AR%1048576%AR%8589934592%AR%137438953472%AR%2%AR%524288%AR%16777216%AR%536870912%AR%16384%AR%268435456%AR%4%AR%4096%AR%512%AR%2147483648%AR%262144%AR%4294967296%AR%16%AR%2097152%AR%4194304%AR%128%AR%256%AR%1024%AR%8388608%AR%1125899906842624%AR%2251799813685248%AR%4503599627370496%OB%true%OB%true%OB%true%OB%0%OB%false%OB%1",
+    "video_player_data": "0%OB%3%OB%null%OB%1%OB%false%OB%true%OB%true%OB%0%OB%null%OB%0,0,null,vp9,1280,720,60.0,null,true,-1,false%OB%1,1,null,ac-3,-1,-1,-1.0,null,false,-1,false%OB%2,2,en,null,-1,-1,-1.0,en,false,-1,false%OB%1%OB%1%OB%0%OB%1.0%OB%false%OB%true%OB%false%OB%null%OB%0%OB%false%OB%null%OB%null%OB%false%OB%0.0%OB%null%OB%null%OB%true%OB%false%OB%0.0%OB%false%OB%true%OB%false%OB%false%OB%true%OB%false%OB%10000%OB%null%OB%0.7%OB%1.0%OB%true%OB%0.1%OB%true%OB%false%OB%0%OB%false%OB%2,2,en,null,-1,-1,-1.0,en,false,-1,false%AR%2,2,21,null,-1,-1,-1.0,indonesia (dibuat otomatis)*,false,-1,false%AR%2,2,1:,null,-1,-1,-1.0,id,false,-1,false%OB%1.0%OB%0%OB%-1%OB%0%OB%id%OB%id%OB%UC56e--MPP0ZEKN6rO6Op5aQ%AR%UCWsDFcIhY2DBi3GB5uykGXA%OB%true%OB%true%OB% %OB%1.0%OB%false%OB% %OB%false%OB%false%OB%0,0,null,vp9,1280,720,60.0,null,true,-1,false%OB%0,0,null,vp9,1280,720,60.0,null,true,-1,false",
+    "video_player_tweaks_data": "false%OB%false%OB%false%OB%false%OB%false%OB%false%OB%null%OB%true%OB%false%OB%false%OB%false%OB%false%OB%false%OB%21495782%OB%null%OB%false%OB%true%OB%false%OB%false%OB%false%OB%true%OB%1.0%OB%false%OB%false%OB%true%OB%true%OB%2%OB%false%OB%false%OB%false%OB%false%OB%true%OB%false%OB%0%OB%false%OB%true%OB%false%OB%100%OB%false%OB%false%OB%true%OB%true%OB%true%OB%null%OB%true%OB%true%OB%true%OB%false%OB%null%OB%false%OB%false%OB%false%OB%false%OB%null%OB%true%OB%false%OB%false%OB%false%OB%false%OB%true%OB%false%OB%false%OB%false",
+    "search_data": "false%OB%0%OB%true%OB%false%OB%false%OB%null%OB%0%OB%true%OB%true%OB%false%OB%false%OB%false",
+    "content_block_data": "false%OB%null%OB%null%OB%null%OB%null%OB%null%OB%sponsor,3%AR%intro,3%AR%outro,3%AR%interaction,3%AR%selfpromo,3%AR%music_offtopic,3%AR%preview,3%AR%poi_highlight,1%AR%filler,3%OB%sponsor%AR%intro%AR%outro%AR%interaction%AR%selfpromo%AR%music_offtopic%AR%preview%AR%poi_highlight%AR%filler%OB%false%OB% %OB%false%OB%5000",
+    "sidebar_data": "0&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;0&vi;null&vi;-1&vi;null&vi;null&vi;-1.0&vi;null&vi;null&vi;null&vi;false&vi;null&vi;null%AR%0&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;15&vi;null&vi;-1&vi;null&vi;null&vi;-1.0&vi;null&vi;null&vi;null&vi;false&vi;null&vi;null%AR%0&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;13&vi;null&vi;-1&vi;null&vi;null&vi;-1.0&vi;null&vi;null&vi;null&vi;false&vi;null&vi;null%AR%0&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;17&vi;null&vi;-1&vi;null&vi;null&vi;-1.0&vi;null&vi;null&vi;null&vi;false&vi;null&vi;null%AR%0&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;19&vi;null&vi;-1&vi;null&vi;null&vi;-1.0&vi;null&vi;null&vi;null&vi;false&vi;null&vi;null%AR%0&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;7&vi;null&vi;-1&vi;null&vi;null&vi;-1.0&vi;null&vi;null&vi;null&vi;false&vi;null&vi;null%AR%0&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;6&vi;null&vi;-1&vi;null&vi;null&vi;-1.0&vi;null&vi;null&vi;null&vi;false&vi;null&vi;null%AR%0&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;5&vi;null&vi;-1&vi;null&vi;null&vi;-1.0&vi;null&vi;null&vi;null&vi;false&vi;null&vi;null%AR%0&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;12&vi;null&vi;-1&vi;null&vi;null&vi;-1.0&vi;null&vi;null&vi;null&vi;false&vi;null&vi;null%AR%0&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;4&vi;null&vi;-1&vi;null&vi;null&vi;-1.0&vi;null&vi;null&vi;null&vi;false&vi;null&vi;null%AR%0&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;3&vi;null&vi;-1&vi;null&vi;null&vi;-1.0&vi;null&vi;null&vi;null&vi;false&vi;null&vi;null%AR%0&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;200&vi;null&vi;-1&vi;null&vi;null&vi;-1.0&vi;null&vi;null&vi;null&vi;false&vi;null&vi;null%AR%0&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;8&vi;null&vi;-1&vi;null&vi;null&vi;-1.0&vi;null&vi;null&vi;null&vi;false&vi;null&vi;null%AR%0&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;20&vi;null&vi;-1&vi;null&vi;null&vi;-1.0&vi;null&vi;null&vi;null&vi;false&vi;null&vi;null%AR%0&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;null&vi;11&vi;null&vi;-1&vi;null&vi;null&vi;-1.0&vi;null&vi;null&vi;null&vi;false&vi;null&vi;null%OB%0%OB%true%OB% "
+  },
+  "prefs": {
+    "vuzee_app": {
+      "you_glow_mode": {
+        "t": "i",
+        "v": 2
+      },
+      "accent_palette": {
+        "t": "i",
+        "v": 0
+      },
+      "shorts_clean_tip": {
+        "t": "b",
+        "v": true
+      },
+      "typing_glow": {
+        "t": "b",
+        "v": false
+      },
+      "liquid_glass": {
+        "t": "b",
+        "v": true
+      },
+      "chip_style": {
+        "t": "i",
+        "v": 1
+      },
+      "you_glow_rgb": {
+        "t": "b",
+        "v": false
+      },
+      "seek_pill": {
+        "t": "b",
+        "v": false
+      },
+      "haptics": {
+        "t": "b",
+        "v": false
+      },
+      "search_glow": {
+        "t": "b",
+        "v": false
+      },
+      "tab_switch_motion": {
+        "t": "b",
+        "v": false
+      },
+      "progress_glow": {
+        "t": "b",
+        "v": false
+      },
+      "player_buttons": {
+        "t": "i",
+        "v": 0
+      }
+    },
+    "vuzee_ui": {
+      "player_button_hidden_mobile_player_previous": {
+        "t": "b",
+        "v": true
+      },
+      "player_button_hidden_mobile_player_cast": {
+        "t": "b",
+        "v": true
+      },
+      "player_button_hidden_mobile_player_next": {
+        "t": "b",
+        "v": true
+      }
+    },
+    "vuzee_background": {
+      "battery_asked": {
+        "t": "b",
+        "v": true
+      }
+    },
+    "vuzee_player": {
+      "ambient_mode": {
+        "t": "b",
+        "v": false
+      },
+      "preferred_video_codec": {
+        "t": "s",
+        "v": "auto"
+      }
+    },
+    "vuzee_player_ui": {
+      "time_remaining": {
+        "t": "b",
+        "v": false
+      },
+      "fullscreen_actions": {
+        "t": "b",
+        "v": true
+      }
+    },
+    "vuzee_nav_tabs": {
+      "labels": {
+        "t": "b",
+        "v": false
+      }
+    },
+    "vuzee_loader": {
+      "loader": {
+        "t": "s",
+        "v": "youtube"
+      }
+    },
+    "mini_pip": {
+      "type": {
+        "t": "i",
+        "v": 2
+      },
+      "auto_pip": {
+        "t": "b",
+        "v": false
+      }
+    },
+    "newtube_theme": {
+      "mode": {
+        "t": "i",
+        "v": 2
+      }
+    },
+    "yt_mod_ui_style": {
+      "glass_tint": {
+        "t": "i",
+        "v": 2
+      },
+      "chip_tabs_style": {
+        "t": "i",
+        "v": 0
+      },
+      "card_corners": {
+        "t": "i",
+        "v": 4
+      },
+      "preset": {
+        "t": "i",
+        "v": -1
+      },
+      "home_chips_behavior": {
+        "t": "i",
+        "v": 1
+      },
+      "tilt_parallax": {
+        "t": "b",
+        "v": false
+      },
+      "title_max_lines": {
+        "t": "i",
+        "v": 3
+      },
+      "dark_surface": {
+        "t": "i",
+        "v": 0
+      },
+      "nav_bar_style": {
+        "t": "i",
+        "v": 0
+      },
+      "disable_global_blur": {
+        "t": "b",
+        "v": false
+      },
+      "glass_blur": {
+        "t": "i",
+        "v": 2
+      },
+      "anim_speed": {
+        "t": "i",
+        "v": 0
+      },
+      "top_bar_style": {
+        "t": "i",
+        "v": 0
+      },
+      "compact_card_spacing": {
+        "t": "b",
+        "v": false
+      }
+    }
+  },
+  "app_icon": "Default"
+}
